@@ -1,2 +1,0 @@
-# LSF-teste
-LSF teste
